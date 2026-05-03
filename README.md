@@ -226,7 +226,10 @@ pip install pandas numpy scikit-learn nltk sastrawi tensorflow gensim imbalanced
 
 ## 👨‍💻 Author
 
-**Wildan Septian**
+* **Nama**      : Wildan Septian
+* **GitHub**    : [myahezz](https://github.com/myahezz)
+* **LinkedIn**  : [wildanseptian](https://www.linkedin.com/in/wildanseptian)
+* **Instagram** : [myahezzz](https://www.instagram.com/myahezzz/)
 
 ---
 
